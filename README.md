@@ -1,31 +1,33 @@
-<p align="center"><img width="100%" src="https://github.com/RauchLukas/Rohbau3D/blob/main/img/rohbau3d_cover.png" /></p>
+<p align="center"><img width="60%" src="https://github.com/RauchLukas/Rohbau3D/blob/main/img/rohbau3d_cover.png" /></p>
 <!-- <p align="center"><em>Figure: Rohbau3D point cloud feature maps</em></p> -->
 
 [![Format Code](https://github.com/RauchLukas/Rohbau3D/actions/workflows/formatter.yml/badge.svg?branch=main)](https://github.com/RauchLukas/Rohbau3D/actions/workflows/formatter.yml)
 [![License](https://img.shields.io/github/license/RauchLukas/Rohbau3D)](https://github.com/RauchLukas/Rohbau3D/blob/main/LICENSE)
 [![Issues](https://img.shields.io/github/issues/RauchLukas/Rohbau3D)](https://github.com/RauchLukas/Rohbau3D/issues)
-[![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41597--025--05827--7-blue)](https://doi.org/10.1038/s41597-025-05827-7)
 [![Cite this repository](https://img.shields.io/badge/cite-CITATION.cff-blue)](https://github.com/RauchLukas/Rohbau3D/blob/main/CITATION.cff)
+<!-- [![DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41597--025--05827--7-blue)](https://doi.org/10.1038/s41597-025-05827-7) -->
 <!-- [![Last commit](https://img.shields.io/github/last-commit/RauchLukas/Rohbau3D)](https://github.com/RauchLukas/Rohbau3D/commits/main) -->
 <!-- [![Pull requests](https://img.shields.io/github/issues-pr/RauchLukas/Rohbau3D)](https://github.com/RauchLukas/Rohbau3D/pulls) -->
 
 
 ## Abstract
 
-**Rohbau3D** is a dataset of real-world indoor construction environments represented by high-resolution 3D point clouds. It comprises **504 LiDAR scans** captured with a terrestrial laser scanner across **14 distinct construction sites**, including residential buildings, a large-scale office complex, educational facilities, and an underground parking garage, all in various stages of shell construction or renovation. Each point cloud is enriched with scalar **laser reflection intensity**, **RGB color** values, and reconstructed **surface normal vectors**. In addition to the native 3D data, the dataset includes high-resolution 2D panoramic renderings of each scene and its associated point cloud features.
+**Rohbau3D** is a real-world terrestrial laser scanning dataset of work-in-progress indoor construction environments. It contains 504 high-resolution scans acquired at 14 construction sites in the Munich area, covering residential, educational, office, underground-parking, and renovation projects. The scanner-centered observations preserve the non-uniform point density, occlusions, reflections, ghost points, and other artifacts characteristic of physical LiDAR measurements. Each point includes Cartesian coordinates, RGB color, reflection intensity, and a reconstructed surface-normal vector.
 
-The latest release further extends Rohbau3D with dense **point-wise semantic class labels** and **instance annotations** for the point clouds, together with corresponding projected annotations in the panoramic renderings. The semantic taxonomy comprises 17 foreground classes and one background class, covering structurally relevant and frequently occurring object categories in shell construction environments. These annotations enable research on semantic segmentation, instance-level scene understanding, and object-wise analysis of real construction-site data.
-
-Designed to reflect the complexity and variability of real-world construction sites, Rohbau3D captures clutter, occlusions, unfinished structures, temporary installations, and characteristic sensing artifacts of terrestrial laser scanning. Rohbau3D is intended to support research in geometric processing, 3D scene understanding, and intelligent computing in structural and civil engineering, while also providing a challenging benchmark for robust perception in complex built environments.
-
+**Rohbau3D-Semantics** extends the original measurements with dense point-wise semantic and scene-local instance annotations. All 12.49 billion points are assigned to one of 17 building-component classes or a background class, resulting in 20,786 annotated object instances. The dataset supports semantic and instance-level analysis in both native 3D space and geometrically aligned panoramic or cube-map representations.
 
 ## Highlights
 
-* 🚀 **Rohbau3D-Semantics**: Dense Semantic and Instance Labels for Indoor Shell Construction Scenes
+* 💥Rohbau3D-Semantics accepted @ [WACV 2027](https://wacv.thecvf.com/virtual/2027/poster/1927)
 
 
 ## Publications
-:page_facing_up: [Rohbau3D: A Shell Construction Site 3D Point Cloud Dataset](https://www.nature.com/articles/s41597-025-05827-7)
+
+:page_facing_up: [Rohbau3D-Semantics: Dense Semantic and Instance Labels for Point Clouds of Indoor Shell Construction Scenes](https://doi.org/10.48550/arXiv.2611.06180)   
+
+:page_facing_up: [From Terrestrial Laser Scans to AI-Ready Site Documentation: A Construction Metrology Case Study](https://doi.org/10.5194/isprs-archives-L-2-W1-2026-199-2026)   
+
+:page_facing_up: [Rohbau3D: A Shell Construction Site 3D Point Cloud Dataset](https://www.nature.com/articles/s41597-025-05827-7)   
 
 
 
@@ -361,6 +363,20 @@ cube_map:
 If you find our work useful in your research, please cite our paper:
 
 ```
+@misc{rauch.2026.Rohbau3DSemantics,
+  title = {Rohbau3D-Semantics: Dense Semantic and Instance Labels for Point Clouds of Indoor Shell Construction Scenes},
+  shorttitle = {Rohbau3D-Semantics},
+  author = {Rauch, Lukas and Braml, Thomas},
+  year = {2026},
+  month = {nov},
+  publisher = {arXiv},
+  doi = {10.48550/ARXIV.2611.06180},
+  urldate = {2026-11-05},
+  copyright = {arXiv.org perpetual, non-exclusive license},
+  keywords = {Computer Vision and Pattern Recognition (cs.CV),FOS: Computer and information sciences}
+}
+
+
 @article{rauch.2025.Rohbau3D,
   title = {Rohbau3D: A Shell Construction Site 3D Point Cloud Dataset},
   shorttitle = {Rohbau3D},
