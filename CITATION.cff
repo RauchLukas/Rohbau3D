@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you find our work useful in your research, please cite our papers below."
+title: "Rohbau3D-Semantics"
+type: dataset
+license: CC-BY-4.0
+url: "https://github.com"
+authors:
+  - family-names: "Rauch"
+    given-names: "Lukas"
+    orcid: "https://orcid.org"
+    affiliation: "University of the Bundeswehr Munich"
+  - family-names: "Braml"
+    given-names: "Thomas"
+    orcid: "https://orcid.org"
+    affiliation: "University of the Bundeswehr Munich"
+doi: 10.48550/ARXIV.2611.06180
+date-released: 2026-11-05
+keywords:
+  - "Computer Vision and Pattern Recognition"
+  - "Point Clouds"
+  - "Shell Construction"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Rauch"
+      given-names: "Lukas"
+      orcid: "https://orcid.org"
+    - family-names: "Braml"
+      given-names: "Thomas"
+      orcid: "https://orcid.org"
+  title: "Rohbau3D-Semantics: Dense Semantic and Instance Labels for Point Clouds of Indoor Shell Construction Scenes"
+  year: 2026
+  month: 11
+  doi: 10.48550/ARXIV.2611.06180
+  collection-title: "arXiv"
+references:
+  - type: article
+    authors:
+      - family-names: "Rauch"
+        given-names: "Lukas"
+        orcid: "https://orcid.org"
+      - family-names: "Braml"
+        given-names: "Thomas"
+        orcid: "https://orcid.org"
+    title: "Rohbau3D: A Shell Construction Site 3D Point Cloud Dataset"
+    journal: "Scientific Data"
+    volume: 12
+    issue: 1
+    start: 1478
+    year: 2025
+    publisher:
+      name: "Nature Publishing Group"
+    issn: "2052-4463"
+    doi: 10.1038/s41597-025-05827-7
